@@ -21,6 +21,7 @@ Demo / capstone project for the Epic Learn **Go Programming Master Course**.
 - **Week 15 teaching kit:** [docs/week-15-day-01/](docs/week-15-day-01/)
 - **Week 16 teaching kit:** [docs/week-16-day-01/](docs/week-16-day-01/)
 - **Slides index:** [docs/slides/](docs/slides/)
+- **Postman collection (API):** [docs/postman/](docs/postman/)
 
 ## Run (week 15+)
 
