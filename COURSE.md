@@ -122,7 +122,7 @@ Legend: **Language** = Go. **SE** = software engineering. **SMS** = what lands i
 
 **Day 1 materials (full kit):** [docs/week-01-day-01/](docs/week-01-day-01/) — slides, presenter notes, student handout, lab sheet, install, troubleshooting, homework. **Printable PDFs:** [docs/week-01-day-01/pdf/](docs/week-01-day-01/pdf/)
 
-**Day 1 slides:** [docs/slides/week-01-day-01.html](docs/slides/week-01-day-01.html) · [presenter notes](docs/slides/week-01-day-01-notes.md)
+**Day 1 slides:** [docs/slides/week-01-day-01.html](docs/slides/week-01-day-01.html) · [presenter notes](docs/slides/week-01-day-01-notes.md) · [presentation guide](docs/week-01-day-01/presentation-guide.md)
 
 **Language / SE**
 
@@ -148,7 +148,7 @@ Legend: **Language** = Go. **SE** = software engineering. **SMS** = what lands i
 
 **Day 1 materials (full kit):** [docs/week-02-day-01/](docs/week-02-day-01/) — slides, presenter notes, student handout, lab sheet, worksheet, troubleshooting, homework. **Printable PDFs + editable PPTX:** [docs/week-02-day-01/pdf/](docs/week-02-day-01/pdf/)
 
-**Day 1 slides:** [docs/slides/week-02-day-01.html](docs/slides/week-02-day-01.html) · [presenter notes](docs/slides/week-02-day-01-notes.md)
+**Day 1 slides:** [docs/slides/week-02-day-01.html](docs/slides/week-02-day-01.html) · [presenter notes](docs/slides/week-02-day-01-notes.md) · [presentation guide](docs/week-02-day-01/presentation-guide.md)
 
 **Language**
 
@@ -173,7 +173,7 @@ Legend: **Language** = Go. **SE** = software engineering. **SMS** = what lands i
 
 **Day 1 materials (full kit):** [docs/week-03-day-01/](docs/week-03-day-01/) — slides, presenter notes, student handout, lab sheet, worksheet, troubleshooting, homework. **Printable PDFs + editable PPTX:** [docs/week-03-day-01/pdf/](docs/week-03-day-01/pdf/)
 
-**Day 1 slides:** [docs/slides/week-03-day-01.html](docs/slides/week-03-day-01.html) · [presenter notes](docs/slides/week-03-day-01-notes.md)
+**Day 1 slides:** [docs/slides/week-03-day-01.html](docs/slides/week-03-day-01.html) · [presenter notes](docs/slides/week-03-day-01-notes.md) · [presentation guide](docs/week-03-day-01/presentation-guide.md)
 
 **Language**
 
@@ -200,7 +200,7 @@ Week 3 is dense. Prefer **two labs** (control+slice, then maps) over rushing map
 
 **Day 1 materials (full kit):** [docs/week-04-day-01/](docs/week-04-day-01/) — slides, presenter notes, student handout, lab sheet, troubleshooting, homework. **Printable PDFs + editable PPTX:** [docs/week-04-day-01/pdf/](docs/week-04-day-01/pdf/)
 
-**Day 1 slides:** [docs/slides/week-04-day-01.html](docs/slides/week-04-day-01.html) · [presenter notes](docs/slides/week-04-day-01-notes.md)
+**Day 1 slides:** [docs/slides/week-04-day-01.html](docs/slides/week-04-day-01.html) · [presenter notes](docs/slides/week-04-day-01-notes.md) · [presentation guide](docs/week-04-day-01/presentation-guide.md)
 
 Hands-on clock starts here (project week 1 of ~12).
 
@@ -239,7 +239,7 @@ Hands-on clock starts here (project week 1 of ~12).
 
 **Day 1 materials (full kit):** [docs/week-05-day-01/](docs/week-05-day-01/) — slides, presenter notes, student handout, lab sheet, troubleshooting, homework. **Printable PDFs + editable PPTX:** [docs/week-05-day-01/pdf/](docs/week-05-day-01/pdf/)
 
-**Day 1 slides:** [docs/slides/week-05-day-01.html](docs/slides/week-05-day-01.html) · [presenter notes](docs/slides/week-05-day-01-notes.md)
+**Day 1 slides:** [docs/slides/week-05-day-01.html](docs/slides/week-05-day-01.html) · [presenter notes](docs/slides/week-05-day-01-notes.md) · [presentation guide](docs/week-05-day-01/presentation-guide.md)
 
 **Why REST this week, before a full functions/structs course:** so every remaining week has a running product. Handlers are taught as “functions the router calls.” Deep function theory is week 6; deep structs are week 7.
 
@@ -270,7 +270,7 @@ Hands-on clock starts here (project week 1 of ~12).
 
 **Day 1 materials (full kit):** [docs/week-06-day-01/](docs/week-06-day-01/) — slides, presenter notes, student handout, lab sheet, troubleshooting, homework. **Printable PDFs + editable PPTX:** [docs/week-06-day-01/pdf/](docs/week-06-day-01/pdf/)
 
-**Day 1 slides:** [docs/slides/week-06-day-01.html](docs/slides/week-06-day-01.html) · [presenter notes](docs/slides/week-06-day-01-notes.md)
+**Day 1 slides:** [docs/slides/week-06-day-01.html](docs/slides/week-06-day-01.html) · [presenter notes](docs/slides/week-06-day-01-notes.md) · [presentation guide](docs/week-06-day-01/presentation-guide.md)
 
 **Language**
 
@@ -295,7 +295,7 @@ Hands-on clock starts here (project week 1 of ~12).
 
 **Day 1 materials (full kit):** [docs/week-07-day-01/](docs/week-07-day-01/) — slides, presenter notes, student handout, lab sheet, troubleshooting, homework. **Printable PDFs + editable PPTX:** [docs/week-07-day-01/pdf/](docs/week-07-day-01/pdf/)
 
-**Day 1 slides:** [docs/slides/week-07-day-01.html](docs/slides/week-07-day-01.html) · [presenter notes](docs/slides/week-07-day-01-notes.md)
+**Day 1 slides:** [docs/slides/week-07-day-01.html](docs/slides/week-07-day-01.html) · [presenter notes](docs/slides/week-07-day-01-notes.md) · [presentation guide](docs/week-07-day-01/presentation-guide.md)
 
 **Language**
 
@@ -322,7 +322,7 @@ Hands-on clock starts here (project week 1 of ~12).
 
 **Day 1 materials (full kit):** [docs/week-08-day-01/](docs/week-08-day-01/) — slides, presenter notes, student handout, lab sheet, troubleshooting, homework. **Printable PDFs + editable PPTX:** [docs/week-08-day-01/pdf/](docs/week-08-day-01/pdf/)
 
-**Day 1 slides:** [docs/slides/week-08-day-01.html](docs/slides/week-08-day-01.html) · [presenter notes](docs/slides/week-08-day-01-notes.md)
+**Day 1 slides:** [docs/slides/week-08-day-01.html](docs/slides/week-08-day-01.html) · [presenter notes](docs/slides/week-08-day-01-notes.md) · [presentation guide](docs/week-08-day-01/presentation-guide.md)
 
 **Language**
 
@@ -346,7 +346,7 @@ Hands-on clock starts here (project week 1 of ~12).
 
 **Day 1 materials (full kit):** [docs/week-09-day-01/](docs/week-09-day-01/) — slides, presenter notes, student handout, lab sheet, troubleshooting, homework. **Printable PDFs + editable PPTX:** [docs/week-09-day-01/pdf/](docs/week-09-day-01/pdf/)
 
-**Day 1 slides:** [docs/slides/week-09-day-01.html](docs/slides/week-09-day-01.html) · [presenter notes](docs/slides/week-09-day-01-notes.md)
+**Day 1 slides:** [docs/slides/week-09-day-01.html](docs/slides/week-09-day-01.html) · [presenter notes](docs/slides/week-09-day-01-notes.md) · [presentation guide](docs/week-09-day-01/presentation-guide.md)
 
 **Language / SE**
 
@@ -372,7 +372,7 @@ Hands-on clock starts here (project week 1 of ~12).
 
 **Day 1 materials (full kit):** [docs/week-10-day-01/](docs/week-10-day-01/) — slides, presenter notes, student handout, lab sheet, troubleshooting, homework. **Printable PDFs + editable PPTX:** [docs/week-10-day-01/pdf/](docs/week-10-day-01/pdf/)
 
-**Day 1 slides:** [docs/slides/week-10-day-01.html](docs/slides/week-10-day-01.html) · [presenter notes](docs/slides/week-10-day-01-notes.md)
+**Day 1 slides:** [docs/slides/week-10-day-01.html](docs/slides/week-10-day-01.html) · [presenter notes](docs/slides/week-10-day-01-notes.md) · [presentation guide](docs/week-10-day-01/presentation-guide.md)
 
 **Language**
 
@@ -398,7 +398,7 @@ Safer lab: fan-out three independent validations with goroutines and collect err
 
 **Day 1 materials (full kit):** [docs/week-11-day-01/](docs/week-11-day-01/) — slides, presenter notes, student handout, lab sheet, troubleshooting, homework. **Printable PDFs + editable PPTX:** [docs/week-11-day-01/pdf/](docs/week-11-day-01/pdf/)
 
-**Day 1 slides:** [docs/slides/week-11-day-01.html](docs/slides/week-11-day-01.html) · [presenter notes](docs/slides/week-11-day-01-notes.md)
+**Day 1 slides:** [docs/slides/week-11-day-01.html](docs/slides/week-11-day-01.html) · [presenter notes](docs/slides/week-11-day-01-notes.md) · [presentation guide](docs/week-11-day-01/presentation-guide.md)
 
 **Language**
 
@@ -421,7 +421,7 @@ If the group is struggling, do the worker pool as a **kata** (thumbnail resizer 
 
 **Day 1 materials (full kit):** [docs/week-12-day-01/](docs/week-12-day-01/) — slides, presenter notes, student handout, lab sheet, troubleshooting, homework. **Printable PDFs + editable PPTX:** [docs/week-12-day-01/pdf/](docs/week-12-day-01/pdf/)
 
-**Day 1 slides:** [docs/slides/week-12-day-01.html](docs/slides/week-12-day-01.html) · [presenter notes](docs/slides/week-12-day-01-notes.md)
+**Day 1 slides:** [docs/slides/week-12-day-01.html](docs/slides/week-12-day-01.html) · [presenter notes](docs/slides/week-12-day-01-notes.md) · [presentation guide](docs/week-12-day-01/presentation-guide.md)
 
 **Language / SE**
 
@@ -444,7 +444,7 @@ If the group is struggling, do the worker pool as a **kata** (thumbnail resizer 
 
 **Day 1 materials (full kit):** [docs/week-13-day-01/](docs/week-13-day-01/) — slides, presenter notes, student handout, lab sheet, troubleshooting, homework. **Printable PDFs + editable PPTX:** [docs/week-13-day-01/pdf/](docs/week-13-day-01/pdf/)
 
-**Day 1 slides:** [docs/slides/week-13-day-01.html](docs/slides/week-13-day-01.html) · [presenter notes](docs/slides/week-13-day-01-notes.md)
+**Day 1 slides:** [docs/slides/week-13-day-01.html](docs/slides/week-13-day-01.html) · [presenter notes](docs/slides/week-13-day-01-notes.md) · [presentation guide](docs/week-13-day-01/presentation-guide.md)
 
 **Language / SE** (this is the *deep* testing week; they have seen `go test` since week 2)
 
@@ -469,7 +469,7 @@ If the group is struggling, do the worker pool as a **kata** (thumbnail resizer 
 
 **Day 1 materials (full kit):** [docs/week-14-day-01/](docs/week-14-day-01/) — slides, presenter notes, presentation guide, student handout, lab sheet, troubleshooting, homework. **Printable PDFs + editable PPTX:** [docs/week-14-day-01/pdf/](docs/week-14-day-01/pdf/)
 
-**Day 1 slides:** [docs/slides/week-14-day-01.html](docs/slides/week-14-day-01.html) · [presenter notes](docs/slides/week-14-day-01-notes.md)
+**Day 1 slides:** [docs/slides/week-14-day-01.html](docs/slides/week-14-day-01.html) · [presenter notes](docs/slides/week-14-day-01-notes.md) · [presentation guide](docs/week-14-day-01/presentation-guide.md)
 
 **SE / data**
 
@@ -494,7 +494,7 @@ See `backend/migrations/001_init.sql`.
 
 **Day 1 materials (full kit):** [docs/week-15-day-01/](docs/week-15-day-01/) — slides, presenter notes, presentation guide, student handout, lab sheet, troubleshooting, homework. **Printable PDFs + editable PPTX:** [docs/week-15-day-01/pdf/](docs/week-15-day-01/pdf/)
 
-**Day 1 slides:** [docs/slides/week-15-day-01.html](docs/slides/week-15-day-01.html) · [presenter notes](docs/slides/week-15-day-01-notes.md)
+**Day 1 slides:** [docs/slides/week-15-day-01.html](docs/slides/week-15-day-01.html) · [presenter notes](docs/slides/week-15-day-01-notes.md) · [presentation guide](docs/week-15-day-01/presentation-guide.md)
 
 **SE / product**
 
@@ -519,7 +519,7 @@ See `backend/migrations/001_init.sql`.
 
 **Day 1 materials (full kit):** [docs/week-16-day-01/](docs/week-16-day-01/) — slides, presenter notes, presentation guide, student handout, lab sheet, troubleshooting, homework. **Printable PDFs + editable PPTX:** [docs/week-16-day-01/pdf/](docs/week-16-day-01/pdf/)
 
-**Day 1 slides:** [docs/slides/week-16-day-01.html](docs/slides/week-16-day-01.html) · [presenter notes](docs/slides/week-16-day-01-notes.md)
+**Day 1 slides:** [docs/slides/week-16-day-01.html](docs/slides/week-16-day-01.html) · [presenter notes](docs/slides/week-16-day-01-notes.md) · [presentation guide](docs/week-16-day-01/presentation-guide.md)
 
 **SE**
 

@@ -12,6 +12,7 @@ Everything needed to teach and sit Week 3. **No SMS code today.** Control flow, 
 | [lab-sheet.pdf](pdf/lab-sheet.pdf) | Gate before they leave |
 | [worksheet.pdf](pdf/worksheet.pdf) | Control + slice gotcha + comma-ok (fill in class) |
 | [week-03-day-01-notes.pdf](pdf/week-03-day-01-notes.pdf) | Your script |
+| [presentation-guide.pdf](pdf/presentation-guide.pdf) | Full presenter guide |
 | [troubleshooting.pdf](pdf/troubleshooting.pdf) | Walk the room |
 | [homework.pdf](pdf/homework.pdf) | After class — coding (8 functions + light algorithms) |
 | [pre-class.pdf](pdf/pre-class.pdf) | Send 2–3 days before |
@@ -30,6 +31,7 @@ PowerPoint only (no Chrome): `./docs/week-03-day-01/generate.sh --pptx-only`
 | Who | Open / print |
 | --- | --- |
 | Instructor presenting | [../slides/week-03-day-01.html](../slides/week-03-day-01.html) (F fullscreen, N notes, P PDF) |
+| Instructor guide | [presentation-guide.md](presentation-guide.md) |
 | Instructor script | [../slides/week-03-day-01-notes.md](../slides/week-03-day-01-notes.md) |
 | Instructor packing + URL sheet | [instructor-checklist.md](instructor-checklist.md) |
 | Night before | [pre-class.md](pre-class.md) |

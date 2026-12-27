@@ -12,6 +12,7 @@ Everything needed to teach and sit Week 2. **No SMS code today.** Types, zero va
 | [lab-sheet.pdf](pdf/lab-sheet.pdf) | Gate before they leave |
 | [worksheet.pdf](pdf/worksheet.pdf) | Zero values + conversions (fill in class) |
 | [week-02-day-01-notes.pdf](pdf/week-02-day-01-notes.pdf) | Your script |
+| [presentation-guide.pdf](pdf/presentation-guide.pdf) | Full presenter guide |
 | [troubleshooting.pdf](pdf/troubleshooting.pdf) | Walk the room |
 | [homework.pdf](pdf/homework.pdf) | After class — 10 exercises + `FullName` tests |
 | [pre-class.pdf](pdf/pre-class.pdf) | Send 2–3 days before |
@@ -30,6 +31,7 @@ PowerPoint only (no Chrome): `./docs/week-02-day-01/generate.sh --pptx-only`
 | Who | Open / print |
 | --- | --- |
 | Instructor presenting | [../slides/week-02-day-01.html](../slides/week-02-day-01.html) (F fullscreen, N notes, P PDF) |
+| Instructor guide | [presentation-guide.md](presentation-guide.md) |
 | Instructor script | [../slides/week-02-day-01-notes.md](../slides/week-02-day-01-notes.md) |
 | Instructor packing + URL sheet | [instructor-checklist.md](instructor-checklist.md) |
 | Night before | [pre-class.md](pre-class.md) |

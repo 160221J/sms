@@ -11,6 +11,7 @@ Everything needed to teach and sit Day 1. **No SMS code today.**
 | [student-handout.pdf](pdf/student-handout.pdf) | Give every student |
 | [lab-sheet.pdf](pdf/lab-sheet.pdf) | Gate before they leave |
 | [week-01-day-01-notes.pdf](pdf/week-01-day-01-notes.pdf) | Your script |
+| [presentation-guide.pdf](pdf/presentation-guide.pdf) | Full presenter guide |
 | [install.pdf](pdf/install.pdf) | Ubuntu / WSL / macOS |
 | [troubleshooting.pdf](pdf/troubleshooting.pdf) | Walk the room |
 | [homework.pdf](pdf/homework.pdf) · [why-go.template.pdf](pdf/why-go.template.pdf) | After class |
@@ -32,6 +33,7 @@ PowerPoint only (no Chrome): `./docs/week-01-day-01/generate.sh --pptx-only`
 | Who | Open / print |
 | --- | --- |
 | Instructor presenting | [../slides/week-01-day-01.html](../slides/week-01-day-01.html) (F fullscreen, N notes, P PDF) |
+| Instructor guide | [presentation-guide.md](presentation-guide.md) |
 | Instructor script | [../slides/week-01-day-01-notes.md](../slides/week-01-day-01-notes.md) |
 | Instructor packing + URL sheet | [instructor-checklist.md](instructor-checklist.md) |
 | Night before | [pre-class.md](pre-class.md) |

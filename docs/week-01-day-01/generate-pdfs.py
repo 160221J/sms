@@ -263,6 +263,7 @@ def main() -> int:
 
     md_jobs = [
         (SLIDES / "week-01-day-01-notes.md", "Presenter notes"),
+        (ROOT / "presentation-guide.md", "Presentation guide (all slides)"),
         (ROOT / "pre-class.md", "Pre-class message"),
         (ROOT / "instructor-checklist.md", "Instructor checklist"),
         (ROOT / "install.md", "Install Go, Git, VS Code"),

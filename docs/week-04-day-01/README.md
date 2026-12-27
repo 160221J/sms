@@ -11,6 +11,7 @@ Everything needed to teach Week 4. **SMS kickoff.** Modules, packages, project l
 | [student-handout.pdf](pdf/student-handout.pdf) | Give every student |
 | [lab-sheet.pdf](pdf/lab-sheet.pdf) | Gate before they leave |
 | [week-04-day-01-notes.pdf](pdf/week-04-day-01-notes.pdf) | Your script |
+| [presentation-guide.pdf](pdf/presentation-guide.pdf) | Full presenter guide |
 | [troubleshooting.pdf](pdf/troubleshooting.pdf) | Walk the room |
 | [homework.pdf](pdf/homework.pdf) | PR skeleton homework |
 | [pre-class.pdf](pdf/pre-class.pdf) | Send 2–3 days before |
@@ -25,6 +26,7 @@ sudo apt install python3-venv python3-full
 | Who | Open / print |
 | --- | --- |
 | Presenting | [../slides/week-04-day-01.html](../slides/week-04-day-01.html) |
+| Guide | [presentation-guide.md](presentation-guide.md) |
 | Script | [../slides/week-04-day-01-notes.md](../slides/week-04-day-01-notes.md) |
 | Packing | [instructor-checklist.md](instructor-checklist.md) |
 | Pre-class | [pre-class.md](pre-class.md) |

@@ -11,6 +11,7 @@
 | [student-handout.pdf](pdf/student-handout.pdf) | Students |
 | [lab-sheet.pdf](pdf/lab-sheet.pdf) | Lab gate |
 | [week-05-day-01-notes.pdf](pdf/week-05-day-01-notes.pdf) | Instructor script |
+| [presentation-guide.pdf](pdf/presentation-guide.pdf) | Full presenter guide |
 | [troubleshooting.pdf](pdf/troubleshooting.pdf) | Walk the room |
 | [homework.pdf](pdf/homework.pdf) | Postman + PR |
 | [pre-class.pdf](pdf/pre-class.pdf) | Send ahead |
@@ -24,6 +25,7 @@
 | Who | Open |
 | --- | --- |
 | Presenting | [../slides/week-05-day-01.html](../slides/week-05-day-01.html) |
+| Guide | [presentation-guide.md](presentation-guide.md) |
 | Script | [../slides/week-05-day-01-notes.md](../slides/week-05-day-01-notes.md) |
 | Students | [student-handout.html](student-handout.html) |
 | Lab gate | [lab-sheet.html](lab-sheet.html) |
